@@ -1,0 +1,26 @@
+{
+  "name": "se-copilot-bff",
+  "version": "1.0.0",
+  "description": "SE Intelligence Copilot – Backend-for-Frontend (BFF)",
+  "main": "dist/app.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node-dev --respawn src/app.ts",
+    "test": "jest --passWithNoTests",
+    "test:coverage": "jest --coverage --passWithNoTests"
+  },
+  "dependencies": {
+    "@fastify/cookie": "^9.3.1",
+    "fastify": "^4.28.1",
+    "ioredis": "^5.3.2",
+    "jose": "^5.9.6",
+    "openid-client": "^5.7.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.13",
+    "@types/node": "^20.16.5",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.2.5",
+    "typescript": "^5.5.4"
+  }
+}
