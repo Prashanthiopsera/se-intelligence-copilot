@@ -1,0 +1,11 @@
+.card {
+  border-radius: 0.75rem;
+  border: 1px solid var(--color-border, #e2e4ea);
+  background: var(--color-surface, #ffffff);
+  padding: 1rem;
+}
+
+.card--warning {
+  background: var(--color-warning-bg, #fdf6e3);
+  border-color: var(--color-warning-border, #f0c36d);
+}

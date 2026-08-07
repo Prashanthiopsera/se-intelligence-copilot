@@ -1,0 +1,25 @@
+.knowledge-chat-page {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  max-width: 48rem;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+}
+
+.knowledge-chat-page__messages {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.knowledge-chat-page__input {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.knowledge-chat-page__error {
+  color: #991b1b;
+  font-size: 0.875rem;
+}

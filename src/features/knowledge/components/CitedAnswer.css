@@ -1,0 +1,18 @@
+.cited-answer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-width: 42rem;
+}
+
+.cited-answer__text {
+  margin: 0;
+  white-space: pre-wrap;
+}
+
+.cited-answer__sources {
+  margin: 0;
+  padding-left: 1.25rem;
+  font-size: 0.8125rem;
+  color: #52525b;
+}

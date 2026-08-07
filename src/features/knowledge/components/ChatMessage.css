@@ -1,0 +1,20 @@
+.chat-message {
+  padding: 0.75rem 1rem;
+  border-radius: 0.75rem;
+  max-width: 42rem;
+}
+
+.chat-message--user {
+  background: #eef2ff;
+  align-self: flex-end;
+}
+
+.chat-message--assistant {
+  background: var(--color-surface, #ffffff);
+  border: 1px solid var(--color-border, #e2e4ea);
+}
+
+.chat-message__content {
+  margin: 0;
+  white-space: pre-wrap;
+}
